@@ -1,0 +1,95 @@
+{
+  "crash_window": {
+    "id": "demo",
+    "started_at": "2025-01-01T09:00:00Z",
+    "ended_at": "2025-01-01T09:10:00Z"
+  },
+  "candidates": [
+    {
+      "thread_id": "alpha",
+      "latest_turn": {
+        "id": "turn-1",
+        "status": "interrupted",
+        "started_at": "2025-01-01T09:05:00Z"
+      },
+      "resume_checkpoint": "scan-3"
+    },
+    {
+      "thread_id": "bravo",
+      "latest_turn": {
+        "id": "turn-2",
+        "status": "active",
+        "started_at": "2025-01-01T09:05:00Z"
+      }
+    },
+    {
+      "thread_id": "charlie",
+      "latest_turn": {
+        "id": "turn-3",
+        "status": "interrupted",
+        "started_at": "2025-01-01T09:05:00Z"
+      },
+      "recovery_receipts": [
+        {
+          "crash_window_id": "demo",
+          "thread_id": "charlie",
+          "latest_turn_id": "turn-3",
+          "status": "proposal_recorded"
+        }
+      ]
+    },
+    {
+      "thread_id": "delta",
+      "latest_turn": {
+        "id": "turn-4",
+        "status": "interrupted",
+        "started_at": "2025-01-01T09:05:00Z"
+      },
+      "recovery_receipts": [
+        {
+          "crash_window_id": "demo",
+          "thread_id": "delta",
+          "latest_turn_id": "turn-4",
+          "status": "completed",
+          "evidence": {
+            "payload": {
+              "status": "completed",
+              "verification_passed": true,
+              "thread_id": "delta",
+              "latest_turn_id": "turn-4",
+              "crash_window_id": "demo"
+            },
+            "sha256": "f6a5dca556807ac438b4450dbd196028a523b2d77834be306525c741421bc05c"
+          }
+        }
+      ]
+    },
+    {
+      "thread_id": "echo",
+      "latest_turn": {
+        "id": "turn-5",
+        "status": "failed",
+        "started_at": "2024-12-31T09:05:00Z"
+      }
+    },
+    {
+      "thread_id": "foxtrot",
+      "latest_turn": {
+        "id": "turn-6",
+        "status": "interrupted",
+        "started_at": "2025-01-01T09:05:00Z"
+      },
+      "continuation_owner": {
+        "status": "confirmed_active"
+      }
+    },
+    {
+      "thread_id": "golf",
+      "latest_turn": {
+        "id": "turn-7",
+        "status": "idle",
+        "started_at": "2025-01-01T09:05:00Z"
+      }
+    }
+  ]
+}
